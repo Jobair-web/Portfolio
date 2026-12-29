@@ -9,7 +9,7 @@ portfolio/
 ├── index.html          # পুরো page-এর structure
 ├── css/style.css       # design tokens, dark/light theme, animation
 ├── js/main.js          # সব content data + interaction (এখানেই বদলান)
-├── images/             # portrait.jpg, brothers-crockeries.jpg, caterpro.jpg, rigrent.jpg, fitlog.jpg, bazardor.jpg, unitypulse.jpg
+├── images/             # portrait.jpg, brothers-crockeries.webp, caterpro.jpg, rigrent.jpg, fleet-orbit.jpg, bazardor.jpg, unitypulse.jpg
 ├── resume/Md_Jobair_Resume.pdf   # download file; the in-page #resume view is generated from js/main.js
 └── README.md
 ```
